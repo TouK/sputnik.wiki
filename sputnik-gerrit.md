@@ -1,6 +1,8 @@
-sputnik 安装
-sputnik 介绍地址 http://labs.criteo.com/2015/02/static-code-analysis-do-it-the-right-way/
-sputnik git地址 https://github.com/TouK/sputnik
+#sputnik 安装
+>sputnik 文档地址 http://labs.criteo.com/2015/02/static-code-analysis-do-it-the-right-way/
+>
+>sputnik git地址 https://github.com/TouK/sputnik
+
 .下载已经打包的sputnik，把sputnik安装到jenkins服务器，如果有slave的也得安装，git地址会有很详细的安装介绍，要注意就是一些配置
 .在安装的时候最好根据文档提供的建议目录安装，安装完后在sputnik根目录创建gerrit.properties
 .gerrit.properties文件内容可以复制文档提供内容，需要修改的有
