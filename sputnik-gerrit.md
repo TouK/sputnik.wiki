@@ -44,6 +44,7 @@ fi
 </pre>
 
 > 配置完以上配置后就能正常的使用sputnik来code review，Execute Shell的添位置顺序也会导致执行顺序的变化
+
 * jenkins打包给gerrit打分需要在gerrit trigger (Jenkins-->Gerrit Trigger)全局配置里面配置 Gerrit Reporting Values(包涵Verify,Code Review)根据实际情况配置好分数
 * 注意点jenkins连接gerrit和sputnik连接gerrit不能使用同一个帐号，不然打分时会有覆盖的情况发生
 
