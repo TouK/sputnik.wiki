@@ -4,6 +4,11 @@
 
 Follow the "Generate a key pair" and "Distributing your public key" sections on this page: http://central.sonatype.org/pages/working-with-pgp-signatures.html
 
+If you have problems with GPG 2.1 or later and issue https://github.com/gradle/gradle/issues/888 is not yet fixed use:
+
+```
+gpg --export-secret-keys >~/.gnupg/secring.gpg
+```
 ## Setup local environment
 
 There is `gradle.properties` file in project's dir. It contains signing settings. You can safely override those with a custom file in `~/.gradle/gradle.properties`, which should have entries such as:
@@ -17,9 +22,18 @@ sonatypeUsername=joe_barr
 sonatypePassword=password2
 ```
 
-## Uploading
+## Releasing with axion
 
-Just execute 
+```
+git tag
+./gradlew currentVersion
+./gradlew markNextVersion -Prelease.version=1.8.0
+git tag
+./gradlew currentVersion
+./gradlew release
+```
+
+## Uploading
 
 ```
 $ gradle uploadArchives
